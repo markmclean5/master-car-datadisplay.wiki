@@ -8,6 +8,7 @@ TO DO List!!:
 - fix pi power saving feature
 
 Future goals:
+- input data filtering
 - Logging to file / log management
 - Graph data display view
 - Gauges with internal readouts & parameter labels
